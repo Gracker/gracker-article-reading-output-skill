@@ -11,7 +11,10 @@ metadata:
     related_skills: [gracker-diagrams, gracker-resonance-writing, obsidian]
 ---
 
-# Gracker 文章阅读与产出
+# Gracker 文章阅读与产出（旧约定 / 兼容）
+
+> **默认入口已迁移到 `gracker/gracker-article-reading`。**  
+> 新请求（含英文中译、按内容多图、英语学习式 Telegram 交付、目录 `文章阅读/`）请加载 `gracker-article-reading`。本 skill 保留为旧输出包路径与字段兼容参考。
 
 ## Overview
 
