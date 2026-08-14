@@ -167,7 +167,7 @@ created: <YYYY-MM-DD>
 2. `infographic-copy.md`
 3. `prompts/infographic.md`
 
-默认使用 **Gracker 信息图**；用户说小红书、社交图、轮播、双图时，使用 **Gracker 小红书风格**。
+默认使用 **Gracker 信息图**，并遵守 `gracker-diagrams` 的分页默认规则：按原文章节/小标题一章一图，不要压成一张总览。用户明确说「只要一张图」才出单页。用户说小红书、社交图、轮播、双图时，使用 **Gracker 小红书风格**；没说双图则按章节出卡。
 
 `structured-content.md` 至少包含：
 
