@@ -192,7 +192,7 @@ Gracker 信息图 / Gracker 小红书双图
 ## 图例 / 来源 / 边界
 ```
 
-`infographic-copy.md` 是最终图上可见文字准入层，必须去掉 AI 味和编辑过程感，遵守 `gracker-diagrams` 的 copy 规则。
+`infographic-copy.md` 是最终图上可见文字准入层，必须去掉 AI 味和编辑过程感，遵守 `gracker-diagrams` 的 copy 规则。转述别人发言时，锁定前执行 `gracker-article-reading` 的 `references/social-and-copy.md`。
 
 `prompts/infographic.md` 必须基于 `gracker-diagrams` 对应模板生成。不要把 `analysis.md` 的分析句直接搬进图上。
 
@@ -201,6 +201,8 @@ Gracker 信息图 / Gracker 小红书双图
 ### 5. Write Social Post
 
 写 `social-post.md`，默认 800 字左右中文社交网络文案。
+
+转述别人发言时，执行 `gracker-article-reading` 的 `references/social-and-copy.md`，并加载 `gracker/gracker-writing` 的报道与问答。从原文的一问一答或带说话人的判断写起，不要把分析提纲写进发布稿。
 
 要求：
 
